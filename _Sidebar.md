@@ -18,11 +18,11 @@
 ---
 
 **Recipes**
-- [All Recipes](#apirecipeall)
-- [Own Recipes](#apireciperecipes)
-- [Create Recipe](#apirecipecreate)
-- [Get Recipe Image](#apireciperecipeidimage)
-- [Get / Update / Delete Recipe](#apireciperecipeid)
-- [Search Recipes](#apirecipesearch)
-- [Favorites](#apiuserfavorites)
-- [Add / Remove Favorite](#apiuserfavoritesrecipeid)
+- [All Recipes](Recipes#apirecipeall)
+- [Own Recipes](Recipes#apireciperecipes)
+- [Create Recipe](Recipes#apirecipecreate)
+- [Get Recipe Image](Recipes#apireciperecipeidimage)
+- [Get / Update / Delete Recipe](Recipes#apireciperecipeid)
+- [Search Recipes](Recipes#apirecipesearch)
+- [Favorites](Recipes#apiuserfavorites)
+- [Add / Remove Favorite](Recipes#apiuserfavoritesrecipeid)
