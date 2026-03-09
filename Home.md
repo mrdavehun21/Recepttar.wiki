@@ -28,7 +28,7 @@ Recepttár lets users:
 | Page | Description |
 |------|-------------|
 | [Authentication & User Management](Authentication-&-User-Management) | Register, login, logout, profile endpoints |
-| | Browse, create, edit, delete recipes |
+| | Browse, create, edit, delete recipes, favorites |
 | | Star ratings and written reviews |
 | | Community polls and voting |
 | | Ingredient search and measurement units |
