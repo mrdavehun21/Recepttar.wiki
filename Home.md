@@ -30,7 +30,7 @@ Recepttár lets users:
 | [Authentication & User Management](Authentication-&-User-Management) | Register, login, logout, profile endpoints |
 | [Recipes](Recipes) | Browse, create, edit, delete recipes, favorites |
 | [Reviews](Reviews) | Star ratings and written reviews |
-| | Community polls and voting |
+| [Polls](Polls) | Community polls and voting |
 | | Ingredient search and measurement units |
 
 
