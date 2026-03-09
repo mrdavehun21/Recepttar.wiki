@@ -44,5 +44,5 @@
 ---
 
 **Ingredients & Measurements**
-- [Search Ingredients](Ingredients & Measurements#apiingredientsearch)
-- [Measurement Units](Ingredients & Measurements#apiingredientunits)
+- [Search Ingredients](Ingredients-&-Measurements#apiingredientsearch)
+- [Measurement Units](Ingredients-&-Measurements#apiingredientunits)
