@@ -40,3 +40,9 @@
 - [Vote on Poll](Polls#apipollpollidvote)
 - [Create Poll](Polls#apipollcreate)
 - [Update / Delete Poll](Polls#apipollpollid)
+
+---
+
+**Ingredients & Measurements**
+- [Search Ingredients](Ingredients & Measurements#apiingredientsearch)
+- [Measurement Units](Ingredients & Measurements#apiingredientunits)
