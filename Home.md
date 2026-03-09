@@ -19,7 +19,7 @@ Recepttár lets users:
 |------|-------------|
 | [System architecture](System-architecture) | System architecture, tech stack, and layer overview |
 | | How to run the project locally |
-| | All MySQL tables and relationships |
+| [Database Schema](Database-Schema) | All MySQL tables and relationships |
 | | HomeCook, ChefMaster, FoodLegend |
 
 
