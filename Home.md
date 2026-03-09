@@ -32,17 +32,3 @@ Recepttár lets users:
 | [Reviews](Reviews) | Star ratings and written reviews |
 | [Polls](Polls) | Community polls and voting |
 | [Ingredients & Measurements](Ingredients-&-Measurements) | Ingredient search and measurement units |
-
-
-## Tech Stack (Summary)
-
-| Layer | Technology |
-|-------|------------|
-| **Frontend** | React |
-| **Backend** | ASP.NET Core Web API (C#) |
-| **Architecture** | NLayer (Controller → Service → Repository) |
-| **Authentication** | Session-based (Cookie Auth) |
-| **Password Security** | BCrypt |
-| **Database** | MySQL via Entity Framework Core |
-| **Object Mapping** | AutoMapper |
-| **Unit Testing** | xUnit / Moq |
