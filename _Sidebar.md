@@ -1,4 +1,4 @@
-# Authentication & User Management
+# Recepttár Wiki
 
 **Registration & Login**
 - [Register](Authentication-&-User-Management#apiuserregister)
@@ -14,3 +14,15 @@
 - [Get Profile by ID](Authentication-&-User-Management#apiuserprofileuserid)
 - [Get Own Profile Picture](Authentication-&-User-Management#apiuserprofileprofilepicture)
 - [Get Profile Picture by ID](Authentication-&-User-Management#apiuserprofileprofilepictureuserid)
+
+---
+
+**Recipes**
+- [All Recipes](#apirecipeall)
+- [Own Recipes](#apireciperecipes)
+- [Create Recipe](#apirecipecreate)
+- [Get Recipe Image](#apireciperecipeidimage)
+- [Get / Update / Delete Recipe](#apireciperecipeid)
+- [Search Recipes](#apirecipesearch)
+- [Favorites](#apiuserfavorites)
+- [Add / Remove Favorite](#apiuserfavoritesrecipeid)
