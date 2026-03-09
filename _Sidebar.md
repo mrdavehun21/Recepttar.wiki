@@ -26,3 +26,9 @@
 - [Search Recipes](Recipes#apirecipesearch)
 - [Favorites](Recipes#apiuserfavorites)
 - [Add / Remove Favorite](Recipes#apiuserfavoritesrecipeid)
+
+---
+
+**Reviews**
+- [Get / Add Reviews](Reviews#apireciperecipeidreviews)
+- [Update / Delete Review](Reviews#apireviewreviewid)
