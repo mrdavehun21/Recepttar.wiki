@@ -32,3 +32,11 @@
 **Reviews**
 - [Get / Add Reviews](Reviews#apireciperecipeidreviews)
 - [Update / Delete Review](Reviews#apireviewreviewid)
+
+---
+
+**Polls**
+- [Active Polls](Polls#apipollactive)
+- [Vote on Poll](Polls#apipollpollidvote)
+- [Create Poll](Polls#apipollcreate)
+- [Update / Delete Poll](Polls#apipollpollid)
