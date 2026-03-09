@@ -31,7 +31,7 @@ Recepttár lets users:
 | [Recipes](Recipes) | Browse, create, edit, delete recipes, favorites |
 | [Reviews](Reviews) | Star ratings and written reviews |
 | [Polls](Polls) | Community polls and voting |
-| [Ingredients-&-Measurements](Ingredients & Measurements) | Ingredient search and measurement units |
+| [Ingredients & Measurements](Ingredients-&-Measurements) | Ingredient search and measurement units |
 
 
 ## Tech Stack (Summary)
