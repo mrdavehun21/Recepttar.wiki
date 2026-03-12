@@ -60,11 +60,11 @@ graph TD
 | `/login` | User login |
 | `/register` | New user registration |
 | `/home` | Main page |
-| `/myrecipes` | View and add user's created recipes |
-| `/profile` | View and edit user profile |
-| `/favourite` | Favorited recipes |
 | `/recipe/:id` | Recipe detail page |
 | `/polls` | All polls view |
+| `/profile` | View and edit user profile |
+| `/profile/:id` | View and edit user profile |
+| `/mycollection` | View and add user's created recipes |
 
 ## Backend Details
 
